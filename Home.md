@@ -42,7 +42,9 @@ Then create a new controller named "ExamplesController.php" in app/Http/Controll
 `use Illuminate\Support\Facades\Storage;`
 
 `class ExamplesController extends Controller`
+
 `{`
+
     `private $trading_service;`
 
     `/**`
