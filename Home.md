@@ -1,3 +1,5 @@
+To use the below code make sure you create a fresh laravel 5 app and install the "l5ebtapi" package, use Laravel's vendor:publish to copy a default config file to "config/l5ebtapi.php" then edit the config file and save your eBay developer app credentials before using this code. You must also get a user token as well. See notes in the controller class constructor below.
+
 I have created a Laravel controller class to demonstrate a simple example of each method in the "l5ebtapi" package. Simply copy the Routes and place them into "routes.php" in a new laravel 5 app.
 
 `// L5ebtapi example routes
