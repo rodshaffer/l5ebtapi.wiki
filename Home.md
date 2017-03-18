@@ -1,16 +1,27 @@
 I have created a Laravel controller class to demonstrate a simple example of each method in the "l5ebtapi" package. Simply copy the Routes and place them into "routes.php" in a new laravel 5 app.
 
 `// L5ebtapi example routes
+
 Route::get('/ebayOfficialTime', 'Examples\ExamplesController@ebayOfficialTime');
+
 Route::get('/ebaySessionId', 'Examples\ExamplesController@ebaySessionId');
+
 Route::get('/ebayToken', 'Examples\ExamplesController@ebayToken');
+
 Route::get('/ebayDetails', 'Examples\ExamplesController@ebayDetails');
+
 Route::get('/ebayCategories', 'Examples\ExamplesController@ebayCategories');
+
 Route::get('/ebayCategoryFeatures', 'Examples\ExamplesController@ebayCategoryFeatures');
+
 Route::get('/ebayCategorySpecifics', 'Examples\ExamplesController@ebayCategorySpecifics');
+
 Route::get('/ebayItem', 'Examples\ExamplesController@ebayItem');
+
 Route::get('/upSiteHostedPictures', 'Examples\ExamplesController@upSiteHostedPictures');
+
 Route::get('/addFixedPriceItemFlatRate', 'Examples\ExamplesController@addFixedPriceItemFlatRate');`
+
 
 Then create a new controller named "ExamplesController.php" in app/Http/Controllers/Examples and copy/paste the below controller class into it.
 
