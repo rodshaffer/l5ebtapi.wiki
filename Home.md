@@ -30,12 +30,15 @@ Then create a new controller named "ExamplesController.php" in app/Http/Controll
 `// Remember the log file is your friend if you have any issues. (storage/logs/laravel.log)`
 
 `// Place this controller into App/Http/Controllers/Examples`
+
 `namespace App\Http\Controllers\Examples;`
 
 `use App\Http\Controllers\Controller;`
+
 `use rodshaffer\l5ebtapi\L5ebtapi;`
 
 `//Required to retrieve the image for uploadSiteHostedPictures`
+
 `use Illuminate\Support\Facades\Storage;`
 
 `class ExamplesController extends Controller`
