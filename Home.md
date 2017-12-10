@@ -1,3 +1,3 @@
 New documentation site in place...
 
-Please see [https://rodshaffer.com/tags/l5ebtapi](https://rodshaffer.com/tags/l5ebtapi)
+Please see [https://rodshaffer.com/articles/search/l5ebtapi](https://rodshaffer.com/articles/search/l5ebtapi)
